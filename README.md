@@ -20,7 +20,7 @@ I created this repository to share insights into the curriculum, showcase my aca
 
 
 ## 🌍 Location and Interests
-Based in Amman, Jordan. I have the ability to issue a valid visit visa to Saudi Arabia when needed.
+Based in Khobar Saudi Arabia.
 
 ## ♟️ Hobbies
 In my free time, I enjoy participating in chess tournaments organized in Jordan.
