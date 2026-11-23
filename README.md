@@ -23,7 +23,7 @@ I created this repository to share insights into the curriculum, showcase my aca
 Based in Khobar Saudi Arabia.
 
 ## ♟️ Hobbies
-In my free time, I enjoy participating in chess tournaments organized in Jordan.
+In my free time, I play in over-the-board chess tournaments. ([FIDE profile](https://ratings.fide.com/profile/YOUR_ID))
 
 ## Let's Connect!
 You can reach me via [LinkedIn](https://www.linkedin.com/in/laith-rasheed/) for professional inquiries or collaborations.
